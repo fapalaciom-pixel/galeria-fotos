@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galería fotográfica</title>
+  <link rel="stylesheet" href="Estilo.css">
+</head>
+<body>
+  <div id="image">Pase el ratón por encima de una imagen para mostrarla aquí</div>
+
+  <img class="preview" src="bacon.jpg" alt="Bacon 1" onmouseover="upDate(this)" onmouseout="unDo()">
+  <img class="preview" src="bacon2.jpg" alt="Bacon 2" onmouseover="upDate(this)" onmouseout="unDo()">
+  <img class="preview" src="bacon3.jpg" alt="Bacon 3" onmouseover="upDate(this)" onmouseout="unDo()">
+
+  <script src="gallery.js"></script>
+</body>
+</html>
